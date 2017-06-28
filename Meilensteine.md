@@ -1,5 +1,5 @@
 # 1. Ideen
-## Ideen sammeln aus verschiedenen Menschen.
+## Ideen aus allen Teilnehmern der Gruppe sammeln.
 # 2. Konzept
 ## Schauen wir an, welche Idee durch vorhandene "Arduino-Mega2560" verwirklicht werden kann.
 # 3. Verwirklichung
