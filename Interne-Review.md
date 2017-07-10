@@ -12,6 +12,6 @@ Ultraschallsensor_LCD_mit_LEDs.ino
 ### Untersuchte Funktionalität
 Distanzmessung mit Ausgabe im LCD-Display und in bestimmtem Intervall leuchtet bestimmte LED.
 ### Reviewergebnisse
-Das Programm funktioniert. Wenn der Abstand sich innerhalb 350ms ändert, bleibt das vorherige Ergebnis auf LCD. Und es kann sein, die leuchtende LED wechselt.
+Das Programm funktioniert. Aber das Ergebnis ist nicht aktuell wegen 350ms Delaytime.
 
 ***
